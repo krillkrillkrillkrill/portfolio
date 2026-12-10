@@ -1,0 +1,20 @@
+html {
+    border-left: 256px solid;
+    border-right: 256px solid;
+}
+
+body {
+    background-color: black;
+    color: white;
+    h1 {
+        font-size: 50px;
+    }
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    .text-box {
+        width: 300px;
+        padding: 16px;
+        background-color: #FF4D4D;
+        color: white;
+    }
+}
