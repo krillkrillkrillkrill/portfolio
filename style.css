@@ -18,10 +18,12 @@ body {
 
     h2 {
         font-size: 30px;
+        text-decoration: underline;
     }
 
     h3 {
         font-size: 24px;
+        background-color: #232323;
     }
     
     .card-row {
@@ -81,13 +83,21 @@ body {
         gap: 16px;
         padding-right: 16px;
         width: max-content;
-        animation: scroll-left 30s linear infinite;
+        animation: scroll-left 20s linear infinite;
     }
 
     .scroll-track img {
         border-radius: 8px;
         height: 300px;
-        width: auto;
+        width: 200px;
+    }
+
+    .album-track img {
+        width: 300px;
+        height: 300px;
+    }
+    .album-track{
+        animation-duration: 30s;
     }
 }
 @keyframes scroll-left {
