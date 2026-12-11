@@ -6,27 +6,45 @@ html {
 body {
     background-color: black;
     color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+
     h1 {
         font-size: 50px;    
         font-weight: bold;
         background-color: #232323;
         padding: 16px;
     }
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
 
+    h2 {
+        font-size: 30px;
+    }
+
+    h3 {
+        font-size: 24px;
+    }
+    
+    .card-row {
+        display: flex;
+        gap: 32px;
+        align-items: stretch;
+    }
     .card {
-        width: 400px;
+        width: 500px;
         overflow: hidden;
         text-align: left;
         margin: 24px;
     }
     
     .card-header {
+        height: 128px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
         font-size: 50px;
         font-weight: bold;
         padding: 12px;
-        text-align: center;
     }
 
     .card-body {
@@ -53,4 +71,30 @@ body {
     .card-orange .card-header {
         background-color: #CC853F;
     }
+
+    .scroll-bar {
+        overflow: hidden;
+    }
+
+    .scroll-track {
+        display: flex;
+        gap: 16px;
+        padding-right: 16px;
+        width: max-content;
+        animation: scroll-left 30s linear infinite;
+    }
+
+    .scroll-track img {
+        border-radius: 8px;
+        height: 300px;
+        width: auto;
+    }
 }
+@keyframes scroll-left {
+        0% {
+            transform: translateX(0);
+        }
+        100% {
+            transform: translateX(-50%)
+        }
+    }
